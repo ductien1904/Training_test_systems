@@ -279,7 +279,7 @@ Dựa trên PRD, thiết kế test case bao gồm các loại:
 ## 📞 Liên hệ & Hỗ trợ
 
 **Tác giả:** ductien1904  
-**Email:** [Contact info]  
+**Email:** boyndt1904@gmail.com  
 **GitHub:** https://github.com/ductien1904  
 
 **Nếu có câu hỏi:**
